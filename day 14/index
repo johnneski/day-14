@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css postioning</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body id="top">
+    <header>
+        <h1>Css Positioning</h1>
+        <p>DAY 14-30 Frontend Challenge</p>
+    </header>
+    <nav class="navbar">
+        <a href="#static">Static</a>
+        <a href="#relative">Relative</a>
+        <a href="#Absolute">Abolute</a>
+        <a href="#Fixed">Fixed</a>
+        <a href="#sticky">Sticky</a>
+    </nav>
+    <main>
+        <section id="static">
+            <h2>Static positioning:</h2>
+            <p>this is the default position value for every HTML element.</p>
+            <div class="Box static-box">Static box</div>
+        </section>
+        <section id="relative">
+            <h2>Relative:</h2>
+            <p>Stays in flow, but can be nudged with top/left</p>
+            <div class="Box relative-box">Relative box</div>
+        </section>
+        <section id="Abolute">
+            <h2>Abolute</h2>
+            <p>the badge is positioned inside its card </p>
+            <div class="card"><span class="badge">NEW</span>
+                <h3>My profile card</h3>
+                <p>Learning css positioning</p></div>
+        </section>
+        <section id="fixed">
+            <h2>Fixed</h2>
+            <p>Removed from flow, placed relative to browser window</p>
+            <div class="Box fixed-box">fixed box</div>
+        </section>
+        <section id="sticky">
+            <h2>Sticky</h2>
+            <p>Scrolls normally, then sticks at a set point</p>
+            <div class="Box sticky-box">Sticky box</div>
+        </section>
+        <section>
+            <h2>Understanding Z-index</h2>
+            <p>these boxes demonstrate how z-index controls overlapping elements</p>
+        </section>
+        <div class="overlapping-container">
+        <div class="overlap-box box-one">box one</div>
+        <div class="overlap-box box-one">box two</div>
+        </div>
+    </main>
+    <a href="#top" class="back to top">Top</a>
+    <footer>
+        <p>Day 14 challenge completed</p>
+    </footer>
+</body>
+</html>
